@@ -153,3 +153,38 @@ main>section:not(.hero){display:none}
 .footer{display:none}
 @media(max-width:900px){.hero{padding:0 4vw}.hero-stage{min-height:760px}.portrait-cutout{left:-5%;top:12%;width:39%;height:70%}.hero-copy{left:27%;top:8%;width:69%}.brand-title{font-size:clamp(58px,11vw,105px)}.hero h1{font-size:clamp(48px,8vw,78px)}.hero-monitor{right:2%;bottom:9%;width:34%}.liquid-shape{right:6%;width:36%}.hero-barcode{left:0;bottom:11%}.hero-category-ribbon{flex-wrap:wrap;justify-content:center;gap:12px 18px}.hero-category-ribbon i{display:none}}
 @media(max-width:560px){.hero-topline{font-size:8px;letter-spacing:1px}.hero-stage{min-height:850px}.portrait-cutout{left:-10%;top:20%;width:54%;height:52%}.hero-copy{left:18%;top:7%;width:80%}.brand-title{font-size:clamp(48px,13vw,74px)}.hero h1{font-size:clamp(42px,11vw,62px);margin:14px 0}.hero-slogan{font-size:10px;padding:8px 11px}.hero-description{max-width:280px;font-size:13px;margin-top:13px}.hero-actions{gap:9px;margin-top:14px;max-width:290px}.hero-action{font-size:9px;padding:10px 11px}.hero-monitor{width:57%;right:3%;bottom:10%;padding:8px}.hero-barcode{bottom:11%;font-size:7px}.hero-barcode span{font-size:17px}.hero-bottomline{font-size:7px;letter-spacing:1px}.hero-category-ribbon{gap:12px 15px;padding:15px 0}.hero-category-ribbon a{font-size:14px}.hero-category-ribbon a b{font-size:20px}}
+
+
+/* SECTION 02 — Dvigat Indie / handmade editorial spread */
+main>section.manifesto{display:none!important}
+main>section.book-feature{display:block!important;position:relative;isolation:isolate;overflow:hidden;padding-top:clamp(54px,7vw,100px);padding-bottom:clamp(76px,9vw,132px);background:var(--paper)}
+.book-feature:before{content:"";position:absolute;z-index:-1;left:-3%;top:17%;width:108%;height:1px;background:var(--edge);transform:rotate(-1.6deg)}
+.book-feature:after{content:"";position:absolute;z-index:-1;right:4%;bottom:8%;width:clamp(130px,18vw,260px);height:clamp(130px,18vw,260px);border:2px solid var(--blue);border-radius:50%;opacity:.72;transform:rotate(13deg)}
+.book-feature .section-kicker{border:0;padding:0 1vw 18px;font-size:10px;letter-spacing:2px}
+.book-feature .section-kicker span:first-child{background:var(--acid);padding:7px 12px;transform:rotate(-1.5deg)}
+.book-feature .section-kicker span:last-child{color:var(--ink);font-family:Georgia,serif;font-style:italic;font-size:13px;letter-spacing:.5px}
+.book-feature-layout{position:relative;min-height:clamp(550px,57vw,790px);display:grid;grid-template-columns:minmax(260px,.92fr) minmax(0,1.08fr);gap:clamp(36px,8vw,130px);align-items:center;padding:clamp(50px,7vw,100px) clamp(2vw,5vw,76px) 55px}
+.book-large{position:relative;z-index:2;display:block;width:min(100%,clamp(270px,32vw,470px));justify-self:center;transform:rotate(-5deg);filter:drop-shadow(18px 22px 10px #17171335);transition:transform .35s ease}
+.book-large:before{inset:17px -22px -17px 18px;background:var(--acid);transform:rotate(7deg);clip-path:polygon(2% 0,100% 3%,97% 98%,0 100%)}
+.book-large:after{content:"";position:absolute;z-index:2;top:-18px;left:34%;width:34%;height:35px;background:#d8ff00b8;transform:rotate(-4deg);clip-path:polygon(0 8%,100% 0,96% 100%,4% 92%)}
+.book-large:hover{transform:rotate(-1deg) translateY(-8px)}
+.book-large img{display:block;width:100%;height:auto;background:#f7f3e8;border:1px solid #17171324}
+.book-text{position:relative;z-index:2;padding:clamp(8px,2vw,28px) 0 0}
+.book-text h2{font-size:clamp(82px,12vw,178px);line-height:.72;letter-spacing:-.095em;margin:28px 0 24px;transform:rotate(-1.3deg);text-shadow:3px 3px 0 var(--paper)}
+.book-text .big-lead{font-size:clamp(21px,2.4vw,34px);line-height:1.04;max-width:560px;letter-spacing:-.035em}
+.book-text p:not(.big-lead){font-size:clamp(14px,1.15vw,17px);line-height:1.65;max-width:470px}
+.book-text .ink-link{font-size:12px;padding:12px 4px;border-bottom-width:5px;transform:rotate(-1deg)}
+.book-margin-note{position:absolute;z-index:3;left:2%;top:12%;font:900 clamp(9px,.9vw,13px)/1.35 monospace;letter-spacing:1px;color:var(--blue);transform:rotate(-8deg);writing-mode:vertical-rl}
+.book-issue{position:absolute;z-index:3;left:2%;bottom:8%;font:900 9px/1.5 monospace;letter-spacing:1.5px;color:var(--muted);transform:rotate(-4deg)}
+.book-handmark{position:absolute;right:4%;top:1%;font:italic 700 clamp(19px,2.3vw,32px) Georgia,serif;color:var(--blue);transform:rotate(7deg)}
+.book-handmark:after{content:"";display:block;width:100%;height:3px;background:var(--blue);transform:rotate(-5deg);margin-top:4px}
+@media(max-width:760px){
+ .book-feature .section-kicker{padding:0 0 14px}
+ .book-feature-layout{min-height:0;grid-template-columns:1fr;gap:46px;padding:65px 4vw 45px}
+ .book-large{width:min(72%,340px);justify-self:center;margin:0 auto 8px}
+ .book-text{padding:0 2vw}
+ .book-text h2{font-size:clamp(76px,17vw,124px);margin:24px 0 20px}
+ .book-margin-note{left:0;top:6%;font-size:9px}
+ .book-issue{left:1%;bottom:1%;font-size:8px}
+ .book-handmark{right:1%;top:-2%;font-size:20px}
+}
