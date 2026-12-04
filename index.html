@@ -1,131 +1,164 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f0eee7">
-  <meta name="description" content="byGagarin — независимые цифровые продукты. Скачай, купи, пользуйся.">
-  <title>byGagarin — цифровые продукты</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eee9df">
+<meta name="description" content="byGagarin® — независимые игры, программы, утилиты и книги. Скачай, купи, пользуйся.">
+<title>byGagarin® — цифровые продукты</title>
+<link rel="preconnect" href="https://all-indi.ru">
+<link rel="preconnect" href="https://raw.githubusercontent.com">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body id="top">
-  <div class="paper-grain" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="wordmark" href="#top" aria-label="byGagarin">by<span>G</span></a>
-    <nav aria-label="Основная навигация">
-      <a href="#projects">Проекты</a>
-      <a href="#software">Программы</a>
-      <a href="#books">Книги</a>
-      <a href="#archive">Архив ↗</a>
-    </nav>
-    <a class="legacy-link" href="https://all-indi.ru/" target="_blank" rel="noopener noreferrer">Старая версия ↗</a>
-  </header>
+<div class="paper-noise" aria-hidden="true"></div>
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="byGagarin home"><span class="pixel-mark">G</span><b>byGagarin<sup>®</sup></b></a>
+  <nav class="main-nav" aria-label="Навигация">
+    <a href="#games" data-i18n="navGames">ИГРЫ</a><a href="#builder" data-i18n="navPrograms">ПРОГРАММЫ</a><a href="#tools" data-i18n="navTools">УТИЛИТЫ</a><a href="#book" data-i18n="navBooks">КНИГИ</a><a href="#archive" data-i18n="navArchive">АРХИВ ↗</a>
+  </nav>
+  <div class="language"><button class="lang active" data-lang="ru">RU</button><span>/</span><button class="lang" data-lang="en">EN</button></div>
+  <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+</header>
 
-  <main>
-    <!-- Утверждённый первый экран: сохраняем его композицию и содержание -->
-    <section class="intro" aria-labelledby="headline">
-      <div class="eyebrow"><span>01 / Независимый проект</span><span>Игры · цифровые продукты · эксперименты</span></div>
-      <div class="intro-grid">
-        <h1 id="headline">Сделано<br><span>не на словах</span></h1>
-        <p class="intro-note">Здесь появляются самостоятельные продукты, которые можно скачать, купить, попробовать. Без лишних обещаний — просто вещи, которые работают.</p>
-      </div>
-      <div class="intro-bottom"><span>Новая площадка. Отдельная история.</span><a href="#projects">Смотреть проекты ↓</a></div>
-    </section>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-topline"><span data-i18n="heroTop">НЕЗАВИСИМЫЕ ЦИФРОВЫЕ ПРОДУКТЫ</span><span>№ 0001 — ∞</span></div>
+  <div class="hero-stage">
+    <div class="portrait-cutout">
+      <img src="https://raw.githubusercontent.com/oprimeroman-art/bygagarin-portfolio/site/portfolio-botx/assets/images/roman-dsc9085.webp" alt="Роман Гагарин в панаме и очках">
+      <span class="portrait-caption">Gagarin<sup>®</sup></span>
+    </div>
+    <div class="hero-copy">
+      <div class="brand-title">byGagarin<sup>®</sup></div>
+      <h1 id="hero-title" data-i18n="heroTitle">ЦИФРОВЫЕ<br>ПРОДУКТЫ</h1>
+      <div class="hero-slogan"><span data-i18n="heroSlogan">СКАЧАЙ / КУПИ / ПОЛЬЗУЙСЯ</span></div>
+      <p class="hero-description" data-i18n="heroDescription">Независимые игры, авторские утилиты, книги и цифровые эксперименты. Не обещания — готовые вещи.</p>
+    </div>
+    <div class="liquid-shape" aria-hidden="true"></div>
+    <div class="hero-doodle doodle-plus" aria-hidden="true">✣</div>
+    <div class="hero-doodle doodle-loop" aria-hidden="true"></div>
+    <div class="hero-doodle doodle-star" aria-hidden="true">✳</div>
+    <a class="hero-book" href="https://all-indi.ru/projects/dvigat-indie/" target="_blank" rel="noopener">
+      <img src="https://all-indi.ru/assets/covers/dvigat-indie.svg" alt="Обложка книги «Двигать инди»">
+      <span data-i18n="bookSticker">КНИГА / 18+</span>
+    </a>
+    <a class="hero-monitor" href="https://all-indi.ru/projects/matrix/" target="_blank" rel="noopener" aria-label="Открыть Оператор Матрицы">
+      <div class="monitor-top"><span>OPERATOR™</span><b>byG</b></div>
+      <img src="https://all-indi.ru/assets/covers/matrix-cover-20261021.webp" alt="Скриншот проекта Оператор Матрицы">
+      <div class="monitor-foot">СИСТЕМА НАБЛЮДЕНИЯ / ДОСТУП ОТКРЫТ</div>
+    </a>
+    <div class="hero-bottomline"><span data-i18n="heroBottom">СВОИ ПРОЕКТЫ. СВОИ ПРАВИЛА.</span><a href="#catalog" data-i18n="heroScroll">ЛИСТАЙ НИЖЕ ↓</a></div>
+  </div>
+</section>
 
-    <section class="projects section-pad" id="projects">
-      <div class="section-head"><span>02 / В работе и в релизе</span><span>Игры и проекты</span></div>
-      <div class="section-title-row">
-        <h2>Не просто<br>названия<span class="acid-dot">.</span></h2>
-        <p>Авторские игры, в которые можно зайти прямо сейчас или следить за их созданием. У каждого проекта — свой характер.</p>
-      </div>
+<section class="manifesto section-wrap" id="catalog">
+  <div class="section-kicker"><span>01 / BYGAGARIN</span><span data-i18n="manifestoKicker">НЕ ПРОСТО ВИТРИНА</span></div>
+  <div class="manifesto-layout">
+    <h2><span data-i18n="manifestoTitleA">НЕ ПРОСТО</span><br><em data-i18n="manifestoTitleB">ВИТРИНА.</em></h2>
+    <div class="manifesto-note"><span class="acid-tag" data-i18n="ruleTag">ПРАВИЛО ПРОСТОЕ</span><p data-i18n="manifestoQuote">Нашёл.<br>Забрал.<br>Запустил.</p><small>BYGAGARIN® / САРАТОВ</small></div>
+    <p class="manifesto-copy" data-i18n="manifestoText">Здесь собраны вещи, которые можно открыть, попробовать, скачать или купить. Игры, программы, утилиты и книги. Большой каталог остаётся на All Indie — сюда попадает отобранное.</p>
+  </div>
+  <div class="category-ribbon"><a href="#games">ИГРЫ <i>↘</i></a><a href="#builder">ПРОГРАММЫ <i>↘</i></a><a href="#tools">УТИЛИТЫ <i>↘</i></a><a href="#book">КНИГИ <i>↘</i></a><a href="#archive">АРХИВ <i>↗</i></a></div>
+</section>
 
-      <div class="project-list">
-        <a class="project-line project-shilo" href="https://all-indi.ru/" target="_blank" rel="noopener noreferrer">
-          <span class="project-index">GAME / 001</span>
-          <span class="project-name">Шило —<br>Чужая история</span>
-          <span class="project-desc">Переписки, люди и решения, которые постепенно складываются в одну большую цепочку.</span>
-          <span class="project-meta"><b>Текстовая игра</b><i>18+</i></span>
-          <span class="project-arrow">↗</span>
-          <span class="project-number">01</span>
-        </a>
-        <a class="project-line project-water" href="https://oprimeroman-art.github.io/Tihaya-Voda/" target="_blank" rel="noopener noreferrer">
-          <span class="project-index">GAME / 002</span>
-          <span class="project-name">Тихая<br>вода</span>
-          <span class="project-desc">Арктическая станция. Архивы. Несколько вариантов того, чем закончится смена.</span>
-          <span class="project-meta"><b>Хоррор / нарратив</b><i>В разработке</i></span>
-          <span class="project-arrow">↗</span>
-          <span class="project-number">02</span>
-        </a>
-        <a class="project-line project-dealer" href="https://snggames.ru/" target="_blank" rel="noopener noreferrer">
-          <span class="project-index">GAME / 003</span>
-          <span class="project-name">МЕНЯЛА<span class="small-ext">.exe</span></span>
-          <span class="project-desc">Автомобили, сделки, ремонт и попытка заработать больше, чем потратил.</span>
-          <span class="project-meta"><b>Автосимулятор</b><i>Играть ↗</i></span>
-          <span class="project-arrow">↗</span>
-          <span class="project-number">03</span>
-        </a>
-        <a class="project-line project-pass" href="https://all-indi.ru/" target="_blank" rel="noopener noreferrer">
-          <span class="project-index">GAME / 004</span>
-          <span class="project-name">Последний<br>пропуск</span>
-          <span class="project-desc">Пункт контроля, документы и решения, за которые придётся отвечать.</span>
-          <span class="project-meta"><b>Симулятор / драма</b><i>В разработке</i></span>
-          <span class="project-arrow">↗</span>
-          <span class="project-number">04</span>
-        </a>
-      </div>
-      <div class="section-tail"><span>Каждая игра — отдельный мир</span><span>Листай дальше ↓</span></div>
-    </section>
+<section class="book-feature section-wrap" id="book">
+  <div class="section-kicker"><span>02 / КНИЖНАЯ ПОЛКА</span><span>ПЕРВОЕ ИЗДАНИЕ · 18+</span></div>
+  <div class="book-feature-layout">
+    <a class="book-large" href="https://all-indi.ru/projects/dvigat-indie/" target="_blank" rel="noopener"><img src="https://all-indi.ru/assets/covers/dvigat-indie.svg" alt="Книга «Двигать инди»"></a>
+    <div class="book-text">
+      <span class="acid-tag" data-i18n="recommend">РЕКОМЕНДУЕМ</span>
+      <h2>ДВИГАТЬ<br>ИНДИ<span class="acid-period">.</span></h2>
+      <p class="big-lead" data-i18n="bookLead">Руководство по маркетингу для инди-разработчиков.</p>
+      <p data-i18n="bookText">Практика, стратегии, кейсы и здравый смысл — чтобы двигать свои игры дальше. Книга о том, как рассказывать о проектах и находить свою аудиторию.</p>
+      <a class="ink-link" href="https://all-indi.ru/projects/dvigat-indie/" target="_blank" rel="noopener"><span data-i18n="openBook">ОТКРЫТЬ КНИГУ</span> ↗</a>
+    </div>
+  </div>
+</section>
 
-    <section class="software section-pad" id="software">
-      <div class="section-head"><span>03 / Инструменты</span><span>Программы и утилиты</span></div>
-      <div class="software-heading">
-        <h2>Маленькие<br>штуки. Большая<br><em>польза.</em></h2>
-        <div class="software-aside"><span class="scribble">✳</span><p>Программы, которые решают конкретную задачу. Без комбайнов на сто кнопок — открыл и пользуешься.</p></div>
-      </div>
-      <div class="tool-rows">
-        <a href="https://all-indi.ru/" class="tool-row"><span>UTILITY / 001</span><b>Gagarin Site Builder</b><small>Конструктор сайтов</small><i>↗</i></a>
-        <a href="https://all-indi.ru/" class="tool-row"><span>UTILITY / 002</span><b>Еда Баланс</b><small>Планирование питания и поиск выгодных покупок</small><i>↗</i></a>
-        <a href="https://all-indi.ru/" class="tool-row"><span>UTILITY / 003</span><b>Другие инструменты</b><small>Новые штуки появляются здесь</small><i>↗</i></a>
-      </div>
-    </section>
+<section class="builder-feature section-wrap" id="builder">
+  <div class="section-kicker"><span>03 / ГЛАВНЫЙ ИНСТРУМЕНТ</span><span data-i18n="builderKicker">СОБСТВЕННЫЙ ПРОДУКТ</span></div>
+  <div class="builder-layout">
+    <div class="builder-copy">
+      <span class="acid-tag" data-i18n="builtTag">СДЕЛАНО ДЛЯ ДЕЛА</span>
+      <h2>GAGARIN<br><em>SITE</em><br>BUILDER<span class="acid-period">.</span></h2>
+      <p class="big-lead" data-i18n="builderLead">Конструктор сайтов, который вырос из эксперимента в самостоятельный продукт.</p>
+      <p data-i18n="builderText">Собирай страницы из готовых блоков, меняй тексты, фотографии и оформление, создавай несколько страниц и скачивай готовый сайт для своего хостинга. Мы не просто взяли готовый инструмент — мы серьёзно переделали его под себя.</p>
+      <div class="micro-facts"><span>422 ПОЗИЦИИ</span><span>200 КОМПОЗИЦИЙ</span><span>ЭКСПОРТ ZIP</span></div>
+      <a class="acid-button" href="https://all-indi.ru/utilities/gagarin-site-builder/" target="_blank" rel="noopener"><span data-i18n="openBuilder">ОТКРЫТЬ КОНСТРУКТОР</span> ↗</a>
+    </div>
+    <a class="builder-poster" href="https://all-indi.ru/utilities/gagarin-site-builder/" target="_blank" rel="noopener">
+      <div class="poster-tape">НОВАЯ ВЕРСИЯ</div>
+      <img src="https://all-indi.ru/assets/covers/gagarin-site-builder.svg" alt="Gagarin Site Builder — оформление проекта">
+      <span class="poster-caption">СОБИРАЙ / РЕДАКТИРУЙ / СКАЧИВАЙ</span>
+    </a>
+  </div>
+</section>
 
-    <section class="books section-pad" id="books">
-      <div class="section-head"><span>04 / Тексты и издания</span><span>Книги</span></div>
-      <div class="book-feature">
-        <div class="book-art" aria-label="Обложка книги «Двигать инди»">
-          <span class="book-age">18+</span><span class="book-author">РОМАН ГАГАРИН</span>
-          <div class="book-face">byG</div>
-          <strong>ДВИГАТЬ<br>ИНДИ</strong>
-          <span class="book-subtitle">Руководство по маркетингу<br>для инди-разработчиков</span>
-          <span class="book-foot">18+</span>
-        </div>
-        <div class="book-copy">
-          <span class="recommend">ПЕРВОЕ ИЗДАНИЕ</span>
-          <h2>Двигать<br>инди<span class="acid-dot">.</span></h2>
-          <p>Руководство по маркетингу для независимых разработчиков. Практика, стратегии, кейсы и здравый смысл — чтобы двигать свои игры дальше.</p>
-          <div class="book-actions"><a class="action-primary" href="https://all-indi.ru/" target="_blank" rel="noopener noreferrer">Скачать ↗</a><a class="action-secondary" href="https://boosty.to/bygagarin" target="_blank" rel="noopener noreferrer">Купить ↗</a></div>
-        </div>
-        <span class="book-doodle" aria-hidden="true">↗</span>
-      </div>
-    </section>
+<section class="games section-wrap" id="games">
+  <div class="section-kicker"><span>04 / ИГРЫ И ПРОЕКТЫ</span><span data-i18n="gamesKicker">РЕАЛЬНЫЕ РАБОТЫ · ALL INDIE</span></div>
+  <div class="games-heading"><h2 data-i18n="gamesTitle">ИГРЫ.<br><em>СВОИМИ</em><br>РУКАМИ.</h2><p data-i18n="gamesIntro">Разные жанры, разные правила. Здесь не выдуманные концепты, а проекты, которые уже существуют. Открывай страницу игры и пробуй.</p></div>
+  <div class="game-collage">
+    <a class="game-piece piece-wide" href="https://all-indi.ru/projects/shilo/" target="_blank" rel="noopener">
+      <img src="https://all-indi.ru/assets/covers/shilo-demo.webp" alt="Обложка игры Шило — Чужая история">
+      <span class="piece-index">GAME / 001 · 18+</span><span class="piece-name">ШИЛО —<br>ЧУЖАЯ ИСТОРИЯ</span><span class="piece-link" data-i18n="openGame">ОТКРЫТЬ ИГРУ ↗</span>
+    </a>
+    <a class="game-piece piece-tall" href="https://all-indi.ru/projects/posle/" target="_blank" rel="noopener">
+      <img src="https://all-indi.ru/assets/covers/posle-blue-menu.jpg" alt="Обложка игры После">
+      <span class="piece-index">GAME / 002</span><span class="piece-name">ПОСЛЕ</span><span class="piece-link" data-i18n="openGame">ОТКРЫТЬ ИГРУ ↗</span>
+    </a>
+    <a class="game-piece" href="https://all-indi.ru/projects/menyala/" target="_blank" rel="noopener">
+      <img src="https://all-indi.ru/assets/covers/menyala-cover-20261021.webp" alt="Обложка игры МЕНЯЛА.exe">
+      <span class="piece-index">GAME / 003</span><span class="piece-name">МЕНЯЛА.exe</span><span class="piece-link" data-i18n="openGame">ОТКРЫТЬ ИГРУ ↗</span>
+    </a>
+    <a class="game-piece" href="https://all-indi.ru/projects/final-clearance/" target="_blank" rel="noopener">
+      <img src="https://all-indi.ru/assets/covers/final-clearance-cover-20261021.webp" alt="Обложка игры Последний пропуск">
+      <span class="piece-index">GAME / 004</span><span class="piece-name">ПОСЛЕДНИЙ<br>ПРОПУСК</span><span class="piece-link" data-i18n="openGame">ОТКРЫТЬ ИГРУ ↗</span>
+    </a>
+    <a class="game-piece piece-wide" href="https://all-indi.ru/projects/matrix/" target="_blank" rel="noopener">
+      <img src="https://all-indi.ru/assets/covers/matrix-cover-20261021.webp" alt="Обложка проекта Оператор Матрицы">
+      <span class="piece-index">GAME / 005 · EXPERIMENT</span><span class="piece-name">ОПЕРАТОР<br>МАТРИЦЫ</span><span class="piece-link" data-i18n="openGame">ОТКРЫТЬ ИГРУ ↗</span>
+    </a>
+  </div>
+  <a class="text-arrow" href="https://all-indi.ru/" target="_blank" rel="noopener" data-i18n="allGames">ВСЕ ПРОЕКТЫ НА ALL INDIE ↗</a>
+</section>
 
-    <section class="archive section-pad" id="archive">
-      <div class="section-head"><span>05 / Всё остальное</span><span>Архив byGagarin</span></div>
-      <div class="archive-grid">
-        <h2>Не всё<br>помещается<br>в категории<span class="acid-dot">.</span></h2>
-        <div class="archive-copy"><p>Эксперименты, небольшие релизы, странные идеи и полезные находки. Архив будет расти вместе с проектами.</p><a href="https://all-indi.ru/" target="_blank" rel="noopener noreferrer">Открыть All Indie <span>↗</span></a></div>
-      </div>
-      <div class="archive-strip" aria-hidden="true"><span>ИГРЫ</span><span>ПРОГРАММЫ</span><span>КНИГИ</span><span>ЭКСПЕРИМЕНТЫ</span><span>ИГРЫ</span><span>ПРОГРАММЫ</span></div>
-    </section>
+<section class="tools section-wrap" id="tools">
+  <div class="section-kicker"><span>05 / ПРОГРАММЫ И УТИЛИТЫ</span><span data-i18n="toolsKicker">ИНСТРУМЕНТЫ В РАБОТУ</span></div>
+  <div class="tools-layout">
+    <div class="tools-heading"><span class="acid-tag" data-i18n="toolsTag">НЕ ТОЛЬКО ИГРЫ</span><h2 data-i18n="toolsTitle">МАЛЕНЬКИЕ<br>ШТУКИ.<br><em>БОЛЬШОЕ</em><br>ДЕЛО.</h2><p data-i18n="toolsText">Программы для повседневных задач, творчества и работы с цифровыми материалами. Выбирай инструмент и переходи на его страницу.</p><a class="ink-link" href="https://all-indi.ru/" target="_blank" rel="noopener"><span data-i18n="allTools">СМОТРЕТЬ ВСЕ УТИЛИТЫ</span> ↗</a></div>
+    <div class="tool-sheet">
+      <a href="https://all-indi.ru/utilities/gagarin-site-builder/" target="_blank" rel="noopener"><span>01 / WEB</span><b>GAGARIN SITE BUILDER</b><i>↗</i></a>
+      <a href="https://all-indi.ru/" target="_blank" rel="noopener"><span>02 / WINDOWS</span><b>HLOP BY GAGARIN</b><i>↗</i></a>
+      <a href="https://all-indi.ru/" target="_blank" rel="noopener"><span>03 / AUDIO</span><b>GAGARIN AUDIO CONVERTER</b><i>↗</i></a>
+      <a href="https://all-indi.ru/" target="_blank" rel="noopener"><span>04 / IMAGE</span><b>GAGARIN IMAGE CONVERTER</b><i>↗</i></a>
+      <a href="https://all-indi.ru/" target="_blank" rel="noopener"><span>05 / DESKTOP</span><b>GAGARIN TASKS</b><i>↗</i></a>
+    </div>
+  </div>
+</section>
 
-    <section class="about section-pad" id="about">
-      <div class="section-head"><span>06 / О проекте</span><span>byGagarin®</span></div>
-      <div class="about-row"><h2>Скачал.<br>Установил.<br><span>Пользуешься.</span></h2><p>byGagarin — независимая площадка цифровых продуктов. Здесь собраны законченные и живые проекты: игры, программы, книги и другие вещи, которые можно забрать себе. Иногда бесплатно. Иногда за деньги.</p></div>
-      <div class="about-links"><a href="https://all-indi.ru/" target="_blank" rel="noopener noreferrer">All Indie — большая мастерская ↗</a><a href="https://snggames.ru/" target="_blank" rel="noopener noreferrer">SNG Games — отдельный игровой проект ↗</a></div>
-    </section>
-  </main>
+<section class="archive section-wrap" id="archive">
+  <div class="archive-stamp">DIGITAL<br>ARCHIVE<br>№ 0001—∞</div>
+  <div class="archive-copy"><div class="section-kicker"><span>06 / ПОЛНЫЙ КАТАЛОГ</span><span>ALL INDIE</span></div><h2 data-i18n="archiveTitle">НЕ ТЕРЯЙСЯ<br>В АРХИВЕ.</h2><p data-i18n="archiveText">byGagarin — отобранная витрина готовых вещей. Большой каталог игр, утилит, сайтов, книг и экспериментов живёт на All Indie.</p><a class="acid-button" href="https://all-indi.ru/" target="_blank" rel="noopener"><span data-i18n="archiveButton">ПЕРЕЙТИ В ALL INDIE</span> ↗</a></div>
+  <div class="archive-mark">∞</div>
+</section>
 
-  <footer><a class="footer-mark" href="#top">by<span>G</span></a><span>Независимые цифровые продукты · 2026</span><a href="#top">Наверх ↑</a></footer>
+<section class="author section-wrap" id="author">
+  <div class="section-kicker"><span>07 / АВТОР</span><span data-i18n="authorKicker">ЗА ПРОДУКТАМИ — ЧЕЛОВЕК</span></div>
+  <div class="author-layout">
+    <div class="author-copy"><span class="acid-tag">byGAGARIN®</span><h2>РОМАН<br>ГАГАРИН<span class="acid-period">.</span></h2><p data-i18n="authorText">Делаю игры, программы, утилиты и книги. byGagarin — место для продуктов, которые уже можно открыть, попробовать или забрать.</p><a class="ink-link" href="https://gagarin.all-indi.ru/" target="_blank" rel="noopener"><span data-i18n="portfolioLink">МОЁ ПОРТФОЛИО</span> ↗</a></div>
+    <a class="author-photo" href="https://gagarin.all-indi.ru/" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/oprimeroman-art/bygagarin-portfolio/site/portfolio-botx/assets/images/roman-dsc9085.webp" alt="Роман Гагарин"></a>
+  </div>
+</section>
+
+<section class="contact section-wrap" id="contact">
+  <div class="section-kicker"><span>08 / СВЯЗЬ</span><span data-i18n="contactKicker">ЕСТЬ ДЕЛО? ПИШИ.</span></div>
+  <h2 data-i18n="contactTitle">НАШЁЛ.<br>ЗАБРАЛ.<br>ПОЛЬЗУЙСЯ.</h2>
+  <div class="contact-bottom"><p data-i18n="contactText">Вопросы по продуктам, сотрудничество или просто желание обсудить очередную странную идею.</p><a href="https://t.me/gagarin64ru" target="_blank" rel="noopener">TELEGRAM ↗</a></div>
+</section>
+</main>
+<footer class="footer"><a class="brand" href="#top"><span class="pixel-mark">G</span><b>byGagarin<sup>®</sup></b></a><span>ЦИФРОВЫЕ ПРОДУКТЫ / САРАТОВ</span><a href="https://all-indi.ru/" target="_blank" rel="noopener">ALL INDIE ↗</a><a href="https://snggames.ru/" target="_blank" rel="noopener">SNG GAMES ↗</a><a href="#top" data-i18n="toTop">НАВЕРХ ↑</a><span>© 2026</span></footer>
+<div class="cursor-matter" aria-hidden="true"></div>
 </body>
 </html>
